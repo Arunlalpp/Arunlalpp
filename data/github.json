@@ -1,16 +1,16 @@
 {
  "user": "Arunlalpp",
  "name": "Arunlal PP",
- "generated_at": "2026-12-23",
+ "generated_at": "2026-12-24",
  "followers": 10,
- "repos": 53,
+ "repos": 52,
  "stars": 0,
- "contributions_year": 181,
- "current_streak": 3,
+ "contributions_year": 192,
+ "current_streak": 4,
  "languages": [
   {
    "name": "TypeScript",
-   "bytes": 2749494,
+   "bytes": 2499326,
    "color": "#3178c6"
   },
   {
@@ -20,13 +20,8 @@
   },
   {
    "name": "HTML",
-   "bytes": 734796,
+   "bytes": 728859,
    "color": "#e34c26"
-  },
-  {
-   "name": "Dart",
-   "bytes": 617177,
-   "color": "#00B4AB"
   },
   {
    "name": "SCSS",
@@ -35,8 +30,13 @@
   },
   {
    "name": "CSS",
-   "bytes": 389737,
+   "bytes": 387438,
    "color": "#663399"
+  },
+  {
+   "name": "Vue",
+   "bytes": 55683,
+   "color": "#41b883"
   }
  ],
  "days": [
@@ -1510,7 +1510,11 @@
   },
   {
    "date": "2026-12-23",
-   "count": 7
+   "count": 17
+  },
+  {
+   "date": "2026-12-24",
+   "count": 1
   }
  ]
 }
